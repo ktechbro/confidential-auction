@@ -1,0 +1,21 @@
+{
+  "name": "confidential-auction",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "hardhat build && node --import tsx test/auction.ts",
+    "demo": "hardhat build && node --import tsx scripts/demo.ts",
+    "check": "tsc --noEmit",
+    "sepolia": "hardhat build && node --import tsx scripts/sepolia.ts"
+  },
+  "dependencies": {
+    "@fhevm/hardhat-plugin-v3": "^0.14.2",
+    "@fhevm/solidity": "^0.14.9",
+    "@types/node": "^22.20.8",
+    "@zama-fhe/sdk": "^3.10.0",
+    "hardhat": "^3.25.0",
+    "tsx": "^4.23.18",
+    "typescript": "^5.9.3",
+    "viem": "^2.58.19"
+  }
+}
